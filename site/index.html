@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#101114">
   <meta name="description" content="Small fixes. Better classics. Browse Old Games Fixes for widescreen improvements, interface corrections and useful tools for classic PC games.">
   <meta property="og:title" content="Old Games Fixes — Small fixes. Better classics.">
-  <meta property="og:description" content="Widescreen improvements and useful tools for classic PC games. Download fixes for Emergency 4 and The Regiment, plus the Simple Mod Launcher.">
+  <meta property="og:description" content="Download fixes for Close Combat: First to Fight, Emergency 4 and The Regiment, plus the Simple Mod Launcher.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://simorss.github.io/OldGamesFixes/screenshots/with-fix.jpg">
   <title>Old Games Fixes — Small fixes. Better classics.</title>
@@ -37,12 +37,37 @@
   </section>
 
   <section class="collection" id="projects" aria-labelledby="collection-title">
-    <div class="section-heading"><div><p class="eyebrow">THE GAME LIBRARY</p><h2 id="collection-title">Find your game<span class="accent">.</span></h2></div><span class="collection-count">2 GAMES</span></div>
+    <div class="section-heading"><div><p class="eyebrow">THE GAME LIBRARY</p><h2 id="collection-title">Find your game<span class="accent">.</span></h2></div><span class="collection-count">3 GAMES</span></div>
     <div class="toolbar">
       <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search the collection…" aria-label="Search projects" autocomplete="off"></label>
     </div>
-    <p class="sr-only" id="results" role="status" aria-live="polite">2 games shown</p>
-    <div id="empty-state" class="empty-state" hidden><h3>No games found.</h3><p>Try “Regiment”, “Emergency”, “FOV” or “launcher”, or reset the filters.</p><button type="button" class="button secondary" id="reset">Show all games</button></div>
+    <p class="sr-only" id="results" role="status" aria-live="polite">3 games shown</p>
+    <div id="empty-state" class="empty-state" hidden><h3>No games found.</h3><p>Try “First to Fight”, “Regiment”, “Emergency” or “FOV”, or reset the filters.</p><button type="button" class="button secondary" id="reset">Show all games</button></div>
+
+    <section class="game-group" id="game-firsttofight" data-game="firsttofight" aria-labelledby="firsttofight-title">
+    <article class="project-card" id="firsttofight" data-category="fix" data-search="close combat first to fight firsttofight ccf2f field of view fov mouse sensitivity ultrawide widescreen hud radar medkit mission timer asi">
+      <div class="project-heading"><h3 class="game-card-title" id="firsttofight-title">Close Combat: First to Fight</h3><span class="badge release">0.4.4 PREVIEW</span></div>
+      <div class="project-main">
+        <div class="project-visual">
+          <a class="launcher-screenshot" href="assets/firsttofight-gameplay.jpg" aria-label="Open the full Close Combat: First to Fight screenshot"><img src="assets/firsttofight-gameplay.jpg" width="3440" height="1440" alt="Close Combat: First to Fight in ultrawide, showing the weapon HUD, squad panels and radar" loading="lazy"></a>
+          <p class="caption">3440 × 1440 development screenshot.</p>
+        </div>
+        <div class="project-info">
+          <h4>FOV, Mouse &amp; Ultrawide HUD Fix</h4>
+          <p class="project-description">Adjust camera FOV and mouse sensitivity during a mission, with an HUD layout for ultrawide displays.</p>
+          <ul class="features">
+            <li><strong>Camera FOV</strong><span>Adjust the normal view with F7 and F8. Set an optional aimed FOV in the INI.</span></li>
+            <li><strong>Mouse sensitivity</strong><span>Use F9 and F10 to adjust the multiplier by 0.05 per press.</span></li>
+            <li><strong>Ultrawide HUD</strong><span>Restores fire mode and first-aid indicators, with proportional squad panels and a circular radar.</span></li>
+            <li><strong>On-screen feedback</strong><span>Remap the hotkeys and see the new value after each adjustment.</span></li>
+          </ul>
+          <div class="tags"><span>Windows</span><span>ASI plugin</span><span>INI configuration</span></div>
+        </div>
+      </div>
+      <div class="project-footer"><div class="footer-links"><a href="https://github.com/Simorss/OldGamesFixes/blob/main/FirstToFight/README.md">Instructions</a><a href="https://github.com/Simorss/OldGamesFixes/blob/main/FirstToFight/CHANGELOG.md">Changelog</a></div><div class="download-actions"><a class="text-link" href="https://github.com/Simorss/OldGamesFixes/releases/tag/firsttofight">Release notes</a><a class="button primary" href="https://github.com/Simorss/OldGamesFixes/releases/download/firsttofight/FirstToFight.FOVFix-v0.4.4-preview.zip">Download v0.4.4</a></div></div>
+      <details class="compatibility"><summary>Compatibility &amp; installation notes</summary><div><p>Tested with one 32-bit Windows build of <code>CCF2F.exe</code>. The English README lists the executable hash and the settings.</p><p>Extract the ZIP beside <code>CCF2F.exe</code>, preserving the <code>scripts</code> folder and any compatible ASI loader already installed.</p></div></details>
+    </article>
+    </section>
 
     <section class="game-group" id="game-emergency4" data-game="emergency4" aria-labelledby="emergency4-title">
 
@@ -114,3 +139,4 @@
 <footer class="site-footer"><div><a class="footer-brand" href="./">Old Games Fixes<span class="accent">.</span></a><p>Made for another playthrough.</p></div><div class="credits"><p>100% of the work was done through <strong>GPT-6.1 Sol</strong>.</p><p>Ultimate ASI Loader is a separate component by <a href="https://github.com/ThirteenAG/Ultimate-ASI-Loader">ThirteenAG</a>.<br>Game names and screenshots belong to their respective owners.</p></div><a class="back-top" href="#" aria-label="Back to top">↑</a></footer>
 </body>
 </html>
+
