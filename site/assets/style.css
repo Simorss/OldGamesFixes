@@ -10,3 +10,23 @@
 @media(max-width:540px){.game-group{padding-left:0;margin-top:20px}.game-card-title{font-size:17px}.download-actions{display:grid;grid-template-columns:1fr auto;gap:14px;width:100%;align-items:center}.download-actions>.primary{grid-column:1/-1;width:100%}.bonus-menu{right:0;min-width:195px}.bonus-preview{padding:20px 12px}.bonus-preview h4{font-size:22px}.bonus-preview p:not(.eyebrow){font-size:11px}.toolbar{margin-bottom:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a,button{transition:none}}
 
+.project-info .game-card-title {
+  color: var(--accent);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.project-labels {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  margin: 0.375rem 0 0.875rem;
+}
+.fix-label {
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
