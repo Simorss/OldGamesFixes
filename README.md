@@ -58,11 +58,3 @@ Please include the game edition, executable hash and clear reproduction steps.
 Made with ❤️ for retro gaming preservation
 
 </div>
-
-
-## Development credits
-
-100% of the work on this was done through **GPT-6.1 Sol**.
-
-The bundled Ultimate ASI Loader is a separate third-party component by ThirteenAG.
-
